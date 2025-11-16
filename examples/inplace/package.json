@@ -4,6 +4,6 @@
   "version": "0.0.1",
   "main": "gulpfile.js",
   "devDependencies": {
-    "gulp": "^4.0.2"
+    "gulp": "^5.0.1"
   }
 }
